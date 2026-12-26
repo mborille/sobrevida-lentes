@@ -4,6 +4,14 @@ Abrir no navegador: [mborille.github.io/sobrevida-lentes/sobrevida-lentes.html](
 
 Recebe os casos do próprio usuário (grupo, data da cimentação, data da falha ou da última revisão, falha sim ou não) e calcula a curva de Kaplan-Meier com intervalo de confiança de 95%, a sobrevida em 1, 2, 3, 5 e 10 anos, o seguimento mediano e a comparação entre grupos pelo teste log-rank. Tudo no navegador, sem enviar dados a servidor.
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/sobrevida-lentes/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636895](https://doi.org/10.5281/zenodo.25636895)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34717038](https://doi.org/10.6084/m9.figshare.34717038)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Arquivos
 
 - `sobrevida-lentes.html`: app de um arquivo só. Abra no navegador (computador ou celular).
