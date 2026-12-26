@@ -7,6 +7,7 @@ date-released: 2026-10-20
 doi: 10.6084/m9.figshare.34717038
 license: MIT
 repository-code: "https://github.com/mborille/sobrevida-lentes"
+url: "https://www.lentedecontatodental.poa.br/sobrevida-lentes/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -20,3 +21,18 @@ keywords:
   - log-rank
   - open source software
 abstract: "Calcula, no navegador e a partir dos casos do próprio usuário, a curva de Kaplan-Meier com intervalo de confiança de 95%, a sobrevida em 1 a 10 anos, o seguimento mediano e o teste log-rank entre grupos para estudos de sobrevida de lentes e laminados. Aplicativo HTML independente com núcleo testado contra um conjunto clássico publicado. Ferramenta de estudo; restaurações do mesmo paciente são tratadas como independentes."
+references:
+  - type: article
+    status: preprint
+    title: "Kaplan–Meier and log-rank analysis in a standalone browser tool for exploratory veneer survival studies"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636895
+    url: "https://doi.org/10.5281/zenodo.25636895"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
