@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Sobrevida de Lentes e Laminados: curvas de Kaplan-Meier e teste log-rank no navegador",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34717038",
+  "description": "Calcula, no navegador e a partir dos casos do próprio usuário, a curva de Kaplan-Meier com intervalo de confiança de 95%, a sobrevida em 1 a 10 anos, o seguimento mediano e o teste log-rank entre grupos para estudos de sobrevida de lentes e laminados. Aplicativo HTML independente com núcleo testado contra um conjunto clássico publicado. Ferramenta de estudo; restaurações do mesmo paciente são tratadas como independentes.",
+  "codeRepository": "https://github.com/mborille/sobrevida-lentes",
+  "url": "https://www.lentedecontatodental.poa.br/sobrevida-lentes/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-20",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "odontologia",
+    "lentes de contato dentais",
+    "laminados cerâmicos",
+    "análise de sobrevida",
+    "Kaplan-Meier",
+    "log-rank",
+    "open source software"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636895",
+    "identifier": "https://doi.org/10.5281/zenodo.25636895",
+    "name": "Kaplan–Meier and log-rank analysis in a standalone browser tool for exploratory veneer survival studies",
+    "url": "https://doi.org/10.5281/zenodo.25636895",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/sobrevida-lentes/"
+  ]
+}
